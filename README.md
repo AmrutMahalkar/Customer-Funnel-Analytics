@@ -1,6 +1,6 @@
 <div align="center">
 
-# Customer Behavior Analytics
+# Customer Funnel Analytics
 
 
 **Python | Pandas | Matplotlib | Seaborn | SciPy**
